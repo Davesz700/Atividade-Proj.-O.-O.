@@ -5,7 +5,7 @@ export interface send{
 
 
 
-export class Notification{
+export abstract class Notification{
     appname: string
     serverDestiny: string
     message: string
@@ -20,9 +20,6 @@ export class Notification{
         this.appname = appname
         this.serverDestiny = serverDestiny
         this.message = message
-    }
-    notificationCreate(appname: string, serverDestiny: string, message: string): Notification{
-        return new Notification(appname, serverDestiny, message)
     }
 
 }
